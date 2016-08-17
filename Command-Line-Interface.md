@@ -1,4 +1,4 @@
-## Note creation
+## Notes
 
 ### Show note information
 Show all information about the note selected by its id. Show all metadata as well as content. Similar to TaskWarrior's `info` command.
@@ -17,4 +17,12 @@ Content
 
     Il était une fois un petit chaton, ...
     ......................................
+```
+
+### Create Note
+Create a new note.
+```zsh
+$ qiq note new -i             # Create in text editor
+$ qiq note new -f myfile.txt  # Create from file
+$ qiq note new                # Read from stdin
 ```
